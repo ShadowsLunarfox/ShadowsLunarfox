@@ -133,8 +133,8 @@
 <!-- BEGIN daily-dev-note -->
 <blockquote>
 <h3 align="center">💬 <samp>Daily Dev Note</samp></h3>
-<h3 align="center"><em>It finally works. Commit first, celebrate second.</em></h3>
-<p align="center">2026-11-29 · Kuala Lumpur</p>
+<h3 align="center"><em>Building tools I&#39;d actually want to use every day.</em></h3>
+<p align="center">2026-11-30 · Kuala Lumpur</p>
 </blockquote>
 <!-- END daily-dev-note -->
 
@@ -322,12 +322,12 @@
 <h2 align="center">🎭 <samp>Daily Dev Meme</samp></h2>
 
 <p align="center">
-  <a href="https://redd.it/1y7q0tq">
-    <img src="assets/profile/dev-meme/current.png?v=92eaa3ed110e" alt="Programming meme: inheritanceInCobol" width="520" />
+  <a href="https://redd.it/1y507pk">
+    <img src="assets/profile/dev-meme/current.png?v=1693c4049d7b" alt="Programming meme: devAndProject" width="477" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://redd.it/1y7q0tq">r/ProgrammerHumor · u/Apprehensive_Bit7392</a> · 2026-11-29</sub>
+  <sub><a href="https://redd.it/1y507pk">r/ProgrammerHumor · u/Recent-Analysis-6880</a> · 2026-11-30</sub>
 </p>
 <!-- END dev-meme -->
 
@@ -335,12 +335,12 @@
 <h3 align="center">每日中文梗图</h3>
 
 <p align="center">
-  <a href="https://res.apihz.cn/img/bqb/502f7e8f650d602d7efad96ccf64fce4.gif">
-    <img src="assets/profile/dev-meme/chinese-current.gif?v=ac5f7ec9061e" alt="每日中文梗图（随机主题）" width="300" />
+  <a href="https://res.apihz.cn/img/bqb/67dfce7d8a172a0654aaa1ebfb8ff0e4.png">
+    <img src="assets/profile/dev-meme/chinese-current.png?v=5d135b1b42d2" alt="每日中文梗图（随机主题）" width="190" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://api.ruseo.cn/api-doc/bqb">中文表情包 · 澄曜API</a> · 2026-11-29</sub>
+  <sub><a href="https://api.ruseo.cn/api-doc/bqb">中文表情包 · 澄曜API</a> · 2026-11-30</sub>
 </p>
 <!-- END chinese-meme -->
 
