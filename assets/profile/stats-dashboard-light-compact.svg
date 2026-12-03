@@ -94,7 +94,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 </metadata>
   <title id="title">GitHub statistics</title>
-  <desc id="description">69 stars; 221 commits in the last year; 2 pull requests; 1 issues; 1 repositories contributed to in the last year; GitHub rank B-. 253 total contributions since 2021-10-04; current streak 0 days, No active streak; longest streak 48 days, Oct 6 – Nov 22. JavaScript 76.30%; CSS 10.59%; C# 7.78%; HTML 2.92%; Python 2.14%; PowerShell 0.26%; Batchfile 0.01%.</desc>
+  <desc id="description">69 stars; 223 commits in the last year; 2 pull requests; 1 issues; 1 repositories contributed to in the last year; GitHub rank B-. 255 total contributions since 2021-10-04; current streak 1 days, Dec 3 – Dec 3; longest streak 48 days, Oct 6 – Nov 22. JavaScript 75.52%; CSS 11.31%; C# 7.06%; HTML 3.91%; Python 1.95%; PowerShell 0.23%; Batchfile 0.01%.</desc>
   <defs><clipPath id="language-bar"><rect x="20" y="350" width="320" height="8" rx="4"/></clipPath></defs>
   <style>
 
@@ -147,7 +147,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <text x="20" y="89" font-size="12" fill="#756782" >Stars</text>
     </g>
 <g class="reveal" style="--stat-delay:0.065s">
-      <text x="126.66666666666667" y="67" font-size="28" fill="#756092" font-weight="700" >221</text>
+      <text x="126.66666666666667" y="67" font-size="28" fill="#756092" font-weight="700" >223</text>
       <text x="126.66666666666667" y="89" font-size="12" fill="#756782" >Commits · year</text>
     </g>
 <g class="reveal" style="--stat-delay:0.130s">
@@ -172,16 +172,16 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <text x="31" y="192" font-size="14" fill="#756782" font-weight="700">Contribution streak</text>
   </g>
     <g class="reveal" style="--stat-delay:0.180s">
-      <title>Contributions: 253; Oct 4, 2021 – present</title>
-      <text x="20" y="231" font-size="28" fill="#367484" font-weight="700" >253</text>
+      <title>Contributions: 255; Oct 4, 2021 – present</title>
+      <text x="20" y="231" font-size="28" fill="#367484" font-weight="700" >255</text>
       <text x="20" y="253" font-size="12" fill="#756782" >Contributions</text>
       <text x="20" y="274" font-size="11" fill="#756782" >Since</text><text x="20" y="288" font-size="11" fill="#756782" >Oct 4, 2021</text>
     </g>
 <g class="reveal" style="--stat-delay:0.255s">
-      <title>Current · days: 0; No active streak</title>
-      <text x="126.66666666666667" y="231" font-size="28" fill="#9c4268" font-weight="700" >0</text>
+      <title>Current · days: 1; Dec 3 – Dec 3</title>
+      <text x="126.66666666666667" y="231" font-size="28" fill="#9c4268" font-weight="700" >1</text>
       <text x="126.66666666666667" y="253" font-size="12" fill="#756782" >Current · days</text>
-      <text x="126.66666666666667" y="274" font-size="11" fill="#756782" >No active streak</text>
+      <text x="126.66666666666667" y="274" font-size="11" fill="#756782" >Dec 3 – Dec 3</text>
     </g>
 <g class="reveal" style="--stat-delay:0.330s">
       <title>Longest · days: 48; Oct 6 – Nov 22</title>
@@ -195,60 +195,60 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <text x="31" y="335" font-size="14" fill="#756782" font-weight="700">Languages</text>
   </g>
     <rect x="20" y="350" width="320" height="8" rx="4" fill="#e6dce9"/>
-    <g clip-path="url(#language-bar)"><g class="language-grow" style="--language-delay:0.08s"><rect x="20" y="350" width="244.16" height="8" fill="#ffd166"/><rect x="264.15999999999997" y="350" width="33.888000000000005" height="8" fill="#bbe8f2"/><rect x="298.048" y="350" width="24.896" height="8" fill="#d7c4f3"/><rect x="322.944" y="350" width="9.344" height="8" fill="#ffaec5"/><rect x="332.288" y="350" width="6.848000000000001" height="8" fill="#ffe9a3"/><rect x="339.136" y="350" width="0.8320000000000001" height="8" fill="#d7c4f3"/><rect x="339.968" y="350" width="0.032" height="8" fill="#ffd3b0"/></g></g>
+    <g clip-path="url(#language-bar)"><g class="language-grow" style="--language-delay:0.08s"><rect x="20" y="350" width="241.664" height="8" fill="#ffd166"/><rect x="261.664" y="350" width="36.192" height="8" fill="#bbe8f2"/><rect x="297.856" y="350" width="22.592" height="8" fill="#d7c4f3"/><rect x="320.448" y="350" width="12.512" height="8" fill="#ffaec5"/><rect x="332.96" y="350" width="6.24" height="8" fill="#ffe9a3"/><rect x="339.2" y="350" width="0.7360000000000001" height="8" fill="#d7c4f3"/><rect x="339.936" y="350" width="0.032" height="8" fill="#ffd3b0"/></g></g>
     <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.12s">
       <circle cx="24" cy="385" r="4" fill="#ffd166"/>
       <text x="36" y="389" font-size="14" fill="#3b2d4f" >JavaScript</text>
-      <text x="340" y="389" font-size="14" fill="#756782" text-anchor="end">76.30%</text>
+      <text x="340" y="389" font-size="14" fill="#756782" text-anchor="end">75.52%</text>
       </g>
       <rect class="language-track" x="20" y="398" width="320" height="3" rx="1.5" fill="#e6dce9" opacity=".6"/>
-      <rect class="language-grow language-progress" x="20" y="398" width="244.16" height="3" rx="1.5" fill="#ffd166" style="--language-delay:0.20s"/>
+      <rect class="language-grow language-progress" x="20" y="398" width="241.664" height="3" rx="1.5" fill="#ffd166" style="--language-delay:0.20s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.19s">
       <circle cx="24" cy="413" r="4" fill="#bbe8f2"/>
       <text x="36" y="417" font-size="14" fill="#3b2d4f" >CSS</text>
-      <text x="340" y="417" font-size="14" fill="#756782" text-anchor="end">10.59%</text>
+      <text x="340" y="417" font-size="14" fill="#756782" text-anchor="end">11.31%</text>
       </g>
       <rect class="language-track" x="20" y="426" width="320" height="3" rx="1.5" fill="#e6dce9" opacity=".6"/>
-      <rect class="language-grow language-progress" x="20" y="426" width="33.888000000000005" height="3" rx="1.5" fill="#bbe8f2" style="--language-delay:0.27s"/>
+      <rect class="language-grow language-progress" x="20" y="426" width="36.192" height="3" rx="1.5" fill="#bbe8f2" style="--language-delay:0.27s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.26s">
       <circle cx="24" cy="441" r="4" fill="#d7c4f3"/>
       <text x="36" y="445" font-size="14" fill="#3b2d4f" >C#</text>
-      <text x="340" y="445" font-size="14" fill="#756782" text-anchor="end">7.78%</text>
+      <text x="340" y="445" font-size="14" fill="#756782" text-anchor="end">7.06%</text>
       </g>
       <rect class="language-track" x="20" y="454" width="320" height="3" rx="1.5" fill="#e6dce9" opacity=".6"/>
-      <rect class="language-grow language-progress" x="20" y="454" width="24.896" height="3" rx="1.5" fill="#d7c4f3" style="--language-delay:0.34s"/>
+      <rect class="language-grow language-progress" x="20" y="454" width="22.592" height="3" rx="1.5" fill="#d7c4f3" style="--language-delay:0.34s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.33s">
       <circle cx="24" cy="469" r="4" fill="#ffaec5"/>
       <text x="36" y="473" font-size="14" fill="#3b2d4f" >HTML</text>
-      <text x="340" y="473" font-size="14" fill="#756782" text-anchor="end">2.92%</text>
+      <text x="340" y="473" font-size="14" fill="#756782" text-anchor="end">3.91%</text>
       </g>
       <rect class="language-track" x="20" y="482" width="320" height="3" rx="1.5" fill="#e6dce9" opacity=".6"/>
-      <rect class="language-grow language-progress" x="20" y="482" width="9.344" height="3" rx="1.5" fill="#ffaec5" style="--language-delay:0.41s"/>
+      <rect class="language-grow language-progress" x="20" y="482" width="12.512" height="3" rx="1.5" fill="#ffaec5" style="--language-delay:0.41s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.40s">
       <circle cx="24" cy="497" r="4" fill="#ffe9a3"/>
       <text x="36" y="501" font-size="14" fill="#3b2d4f" >Python</text>
-      <text x="340" y="501" font-size="14" fill="#756782" text-anchor="end">2.14%</text>
+      <text x="340" y="501" font-size="14" fill="#756782" text-anchor="end">1.95%</text>
       </g>
       <rect class="language-track" x="20" y="510" width="320" height="3" rx="1.5" fill="#e6dce9" opacity=".6"/>
-      <rect class="language-grow language-progress" x="20" y="510" width="6.848000000000001" height="3" rx="1.5" fill="#ffe9a3" style="--language-delay:0.48s"/>
+      <rect class="language-grow language-progress" x="20" y="510" width="6.24" height="3" rx="1.5" fill="#ffe9a3" style="--language-delay:0.48s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.47s">
       <circle cx="24" cy="525" r="4" fill="#d7c4f3"/>
       <text x="36" y="529" font-size="14" fill="#3b2d4f" >PowerShell</text>
-      <text x="340" y="529" font-size="14" fill="#756782" text-anchor="end">0.26%</text>
+      <text x="340" y="529" font-size="14" fill="#756782" text-anchor="end">0.23%</text>
       </g>
       <rect class="language-track" x="20" y="538" width="320" height="3" rx="1.5" fill="#e6dce9" opacity=".6"/>
-      <rect class="language-grow language-progress" x="20" y="538" width="0.8320000000000001" height="3" rx="1.5" fill="#d7c4f3" style="--language-delay:0.55s"/>
+      <rect class="language-grow language-progress" x="20" y="538" width="0.7360000000000001" height="3" rx="1.5" fill="#d7c4f3" style="--language-delay:0.55s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.54s">
