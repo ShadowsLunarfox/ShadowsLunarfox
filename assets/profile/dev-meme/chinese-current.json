@@ -1,9 +1,9 @@
 {
-  "width": 56,
-  "height": 53,
-  "imageUrl": "https://res.apihz.cn/img/bqb/f248825d6661f193bb91d2de45de39e6.jpg",
-  "sha256": "4f76945946d1c0fcbaf260e9dee15051aab3f6b9e3b2f0628dc3b1992d33ded7",
-  "date": "2026-12-04",
+  "width": 300,
+  "height": 300,
+  "imageUrl": "https://res.apihz.cn/img/bqb/fca5454709ac14e9206351854479e9d7.jpg",
+  "sha256": "1cfd4ab0f1c63a62fc510cc32a2f64f7bf6aa029c27ee5823eebf6573a4b508e",
+  "date": "2026-12-05",
   "asset": "chinese-current.jpg",
   "source": "https://api.ruseo.cn/api-doc/bqb"
 }
