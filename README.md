@@ -133,8 +133,8 @@
 <!-- BEGIN daily-dev-note -->
 <blockquote>
 <h3 align="center">💬 <samp>Daily Dev Note</samp></h3>
-<h3 align="center"><em>Fixed one bug. Unlocked two more.</em></h3>
-<p align="center">2026-12-07 · Kuala Lumpur</p>
+<h3 align="center"><em>First run worked? Check that you didn&#39;t run yesterday&#39;s build.</em></h3>
+<p align="center">2026-12-08 · Kuala Lumpur</p>
 </blockquote>
 <!-- END daily-dev-note -->
 
@@ -322,12 +322,12 @@
 <h2 align="center">🎭 <samp>Daily Dev Meme</samp></h2>
 
 <p align="center">
-  <a href="https://redd.it/1yc0k0c">
-    <img src="assets/profile/dev-meme/current.png?v=94bf3d7bff61" alt="Programming meme: readTheDocumentation" width="493" />
+  <a href="https://redd.it/1y6q0yt">
+    <img src="assets/profile/dev-meme/current.png?v=8a890167c26d" alt="Programming meme: toShellOrNotToShell" width="420" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://redd.it/1yc0k0c">r/ProgrammerHumor · u/Apprehensive_Bit7392</a> · 2026-12-07</sub>
+  <sub><a href="https://redd.it/1y6q0yt">r/ProgrammerHumor · u/regseb</a> · 2026-12-08</sub>
 </p>
 <!-- END dev-meme -->
 
