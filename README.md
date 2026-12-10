@@ -133,8 +133,8 @@
 <!-- BEGIN daily-dev-note -->
 <blockquote>
 <h3 align="center">💬 <samp>Daily Dev Note</samp></h3>
-<h3 align="center"><em>Today&#39;s goal: write code that tomorrow&#39;s me can understand.</em></h3>
-<p align="center">2026-12-09 · Kuala Lumpur</p>
+<h3 align="center"><em>Turning a small idea into a useful little tool.</em></h3>
+<p align="center">2026-12-10 · Kuala Lumpur</p>
 </blockquote>
 <!-- END daily-dev-note -->
 
@@ -322,12 +322,12 @@
 <h2 align="center">🎭 <samp>Daily Dev Meme</samp></h2>
 
 <p align="center">
-  <a href="https://redd.it/1ya5w39">
-    <img src="assets/profile/dev-meme/current.png?v=eb362f70d60a" alt="Programming meme: cantDeployDueToUbuntuMirrorOutageButAtLeastGithubIsUp" width="509" />
+  <a href="https://redd.it/1yc4u01">
+    <img src="assets/profile/dev-meme/current.gif?v=c67572bb5455" alt="Programming meme: myRealjobdescription" width="436" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://redd.it/1ya5w39">r/ProgrammerHumor · u/jllauser</a> · 2026-12-09</sub>
+  <sub><a href="https://redd.it/1yc4u01">r/ProgrammerHumor · u/NomsaMbeki-8</a> · 2026-12-10</sub>
 </p>
 <!-- END dev-meme -->
 
