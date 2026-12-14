@@ -133,8 +133,8 @@
 <!-- BEGIN daily-dev-note -->
 <blockquote>
 <h3 align="center">💬 <samp>Daily Dev Note</samp></h3>
-<h3 align="center"><em>The program isn&#39;t frozen. It&#39;s contemplating life.</em></h3>
-<p align="center">2026-12-13 · Kuala Lumpur</p>
+<h3 align="center"><em>Closing the gap between &quot;should work&quot; and &quot;doesn&#39;t work&quot;.</em></h3>
+<p align="center">2026-12-14 · Kuala Lumpur</p>
 </blockquote>
 <!-- END daily-dev-note -->
 
@@ -322,12 +322,12 @@
 <h2 align="center">🎭 <samp>Daily Dev Meme</samp></h2>
 
 <p align="center">
-  <a href="https://redd.it/1yfawmu">
-    <img src="assets/profile/dev-meme/current.png?v=c606dff73736" alt="Programming meme: rareCaseOfUnityBetweenCodersAndMathematicians" width="520" />
+  <a href="https://redd.it/1yijo0l">
+    <img src="assets/profile/dev-meme/current.png?v=89f381d64385" alt="Programming meme: approveAllCommands" width="520" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://redd.it/1yfawmu">r/ProgrammerHumor · u/tatstytastycakes</a> · 2026-12-13</sub>
+  <sub><a href="https://redd.it/1yijo0l">r/ProgrammerHumor · u/TobyWasBestSpiderMan</a> · 2026-12-14</sub>
 </p>
 <!-- END dev-meme -->
 
