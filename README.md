@@ -133,8 +133,8 @@
 <!-- BEGIN daily-dev-note -->
 <blockquote>
 <h3 align="center">💬 <samp>Daily Dev Note</samp></h3>
-<h3 align="center"><em>Can&#39;t find the bug? Turn on the logs.</em></h3>
-<p align="center">2026-12-17 · Kuala Lumpur</p>
+<h3 align="center"><em>Fox cache cleared. Reloading inspiration...</em></h3>
+<p align="center">2026-12-18 · Kuala Lumpur</p>
 </blockquote>
 <!-- END daily-dev-note -->
 
@@ -322,12 +322,12 @@
 <h2 align="center">🎭 <samp>Daily Dev Meme</samp></h2>
 
 <p align="center">
-  <a href="https://redd.it/1ykr3a7">
-    <img src="assets/profile/dev-meme/current.png?v=92bcd3cb81e0" alt="Programming meme: intString" width="371" />
+  <a href="https://redd.it/1yixoyi">
+    <img src="assets/profile/dev-meme/current.png?v=b8516e708831" alt="Programming meme: theGoodOldDays" width="293" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://redd.it/1ykr3a7">r/ProgrammerHumor · u/--CultureBlitz</a> · 2026-12-17</sub>
+  <sub><a href="https://redd.it/1yixoyi">r/ProgrammerHumor · u/QuantumFluxSpaghetti</a> · 2026-12-18</sub>
 </p>
 <!-- END dev-meme -->
 
