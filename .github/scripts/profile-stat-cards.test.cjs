@@ -83,16 +83,35 @@ test('responsive dashboards preserve all languages and reduced motion with flat 
   }
 });
 
-test('a failed service prevents a refresh and valid services preserve the established counting options', async () => {
+test('a temporary gateway error is retried while preserving the established counting options', async () => {
   const requests = [];
   const response = url => url.hostname.includes('demolab') ? JSON.stringify(streak) : url.pathname.includes('top-langs') ? languagesSvg : overviewSvg();
   const result = await fetchProfileStats('Lunarfox', async url => {
     requests.push(url);
+    if (url.pathname === '/api' && requests.length === 1) return { ok: false, status: 502 };
     return { ok: true, text: async () => response(url) };
   });
   assert.deepEqual(result.overview, overview);
+  assert.deepEqual(result.languages, parseLanguages(languagesSvg));
+  assert.deepEqual(result.streak, streak);
+  assert.deepEqual(requests.map(url => url.pathname), ['/api', '/', '/api/top-langs/', '/api']);
+  assert.equal(requests[0].hostname, 'github-stats-extended.vercel.app');
+  assert.equal(requests[2].hostname, requests[0].hostname);
   assert.equal(requests[0].searchParams.get('number_format'), 'long');
   assert.equal(requests[0].searchParams.get('include_all_commits'), 'false');
+  assert.equal(requests[0].searchParams.get('count_private'), 'false');
   assert.equal(requests[1].searchParams.get('timezone'), 'Asia/Kuala_Lumpur');
-  await assert.rejects(fetchProfileStats('Lunarfox', async () => ({ ok: false, status: 503 })), /HTTP 503/);
+  assert.equal(requests[2].searchParams.get('langs_count'), '20');
+});
+
+test('a persistent service outage prevents a refresh after three attempts', async () => {
+  let overviewAttempts = 0;
+  await assert.rejects(fetchProfileStats('Lunarfox', async url => {
+    if (url.pathname === '/api') {
+      overviewAttempts++;
+      return { ok: false, status: 503 };
+    }
+    return { ok: true, text: async () => url.pathname === '/' ? JSON.stringify(streak) : languagesSvg };
+  }), /github-stats-extended\.vercel\.app\/api, HTTP 503/);
+  assert.equal(overviewAttempts, 3);
 });

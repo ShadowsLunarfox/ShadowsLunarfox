@@ -9,7 +9,7 @@ Each optional section has `BEGIN` and `END` comments in README.md so it can be r
 | Activity graph | [Ashutosh00710/github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | `activity-graph.yml`, daily |
 | Contribution snake | [Platane/snk](https://github.com/Platane/snk) | `snake.yml`, daily |
 | 3D contributions | [yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) | `profile-3d.yml`, daily |
-| GitHub statistics dashboard | Existing Shion statistics service and [DenverCoder1/github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats), combined animated SVG with overview, streaks and languages | `profile-stats.yml`, daily |
+| GitHub statistics dashboard | [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) and [DenverCoder1/github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats), combined animated SVG with overview, streaks and languages | `profile-stats.yml`, daily |
 | Featured repositories | GitHub REST API, local SVG card renderer | `featured-repositories.yml`, daily or when the configuration changes |
 | Learning badges | Public Microsoft Learn profile and verified achievements, plus Google badge share links | `learning-badges.yml`, daily |
 | Daily developer note | Local quote collection, rotated by Kuala Lumpur calendar date | `daily-refresh.yml`, preparation step |
@@ -66,7 +66,7 @@ The language section includes a combined distribution bar, every returned langua
 
 Flat decorations consist of short pastel heading accents, three colored lines on the top border, and three slowly pulsing dots. Metric values fade in with staggered delays. Border accents draw in, language labels pop in, and progress bars grow from the left. Data entrance animations play once and use `profile-language-motion.cjs`. The dashboard has no gradients, shadows, filters, or 3D effects. Comic Neue regular and bold WOFF2 files are embedded. `prefers-reduced-motion` disables animation and shows complete static data.
 
-`generate-profile-stats.cjs` uses the existing public statistics services and calculates streaks in `Asia/Kuala_Lumpur`. It fetches, validates, and renders both themes and sizes before updating `statistics.json` and the four SVG snapshots. Service errors preserve existing files. `daily-refresh.yml` calls `profile-stats.yml` as part of the daily 00:17 Kuala Lumpur refresh. Relevant pushes and manual runs use the same sequence.
+`generate-profile-stats.cjs` fetches the overview and languages from GitHub Stats Extended and daily streaks from Streak Stats in `Asia/Kuala_Lumpur`. It retries network failures and HTTP 5xx responses up to twice. It validates all data and renders both themes and sizes before updating `statistics.json` and the four SVG snapshots. Persistent service errors preserve existing files. `daily-refresh.yml` calls `profile-stats.yml` as part of the daily 00:17 Kuala Lumpur refresh. Relevant pushes and manual runs use the same sequence.
 
 ```powershell
 node .github/scripts/generate-profile-stats.cjs
