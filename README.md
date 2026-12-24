@@ -133,8 +133,8 @@
 <!-- BEGIN daily-dev-note -->
 <blockquote>
 <h3 align="center">💬 <samp>Daily Dev Note</samp></h3>
-<h3 align="center"><em>Today&#39;s improvement: one less detour, one fewer click.</em></h3>
-<p align="center">2026-12-24 · Kuala Lumpur</p>
+<h3 align="center"><em>&quot;Just a temporary fix&quot; is often a lifetime commitment.</em></h3>
+<p align="center">2026-12-25 · Kuala Lumpur</p>
 </blockquote>
 <!-- END daily-dev-note -->
 
@@ -322,12 +322,12 @@
 <h2 align="center">🎭 <samp>Daily Dev Meme</samp></h2>
 
 <p align="center">
-  <a href="https://redd.it/1ym9y2e">
-    <img src="assets/profile/dev-meme/current.png?v=11887134f0fb" alt="Programming meme: eightBitSandwich" width="374" />
+  <a href="https://redd.it/1yrzw2o">
+    <img src="assets/profile/dev-meme/current.png?v=61c8e0baa818" alt="Programming meme: weHaveAlmostGoneFullCircle" width="520" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://redd.it/1ym9y2e">r/ProgrammerHumor · u/--CultureBlitz</a> · 2026-12-24</sub>
+  <sub><a href="https://redd.it/1yrzw2o">r/ProgrammerHumor · u/ruumoo</a> · 2026-12-25</sub>
 </p>
 <!-- END dev-meme -->
 
