@@ -94,7 +94,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 </metadata>
   <title id="title">GitHub statistics</title>
-  <desc id="description">69 stars; 228 commits in the last year; 2 pull requests; 1 issues; 1 repositories contributed to in the last year; GitHub rank B-. 263 total contributions since 2021-10-04; current streak 2 days, Dec 23 – Dec 24; longest streak 48 days, Oct 6 – Nov 22. JavaScript 75.03%; CSS 11.23%; C# 7.71%; HTML 3.86%; Python 1.92%; PowerShell 0.24%; Batchfile 0.01%.</desc>
+  <desc id="description">69 stars; 231 commits in the last year; 2 pull requests; 1 issues; 1 repositories contributed to in the last year; GitHub rank B-. 263 total contributions since 2021-10-04; current streak 2 days, Dec 23 – Dec 24; longest streak 48 days, Oct 6 – Nov 22. JavaScript 76.07%; CSS 10.84%; C# 7.30%; HTML 3.75%; Python 1.82%; PowerShell 0.22%; Batchfile 0.01%.</desc>
   <defs><clipPath id="language-bar"><rect x="28" y="281" width="784" height="8" rx="4"/></clipPath></defs>
   <style>
 
@@ -147,7 +147,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <text x="28" y="96" font-size="13" fill="#adbac7" >Stars</text>
     </g>
 <g class="reveal" style="--stat-delay:0.065s">
-      <text x="158.66666666666666" y="74" font-size="28" fill="#d7c4f3" font-weight="700" >228</text>
+      <text x="158.66666666666666" y="74" font-size="28" fill="#d7c4f3" font-weight="700" >231</text>
       <text x="158.66666666666666" y="96" font-size="13" fill="#adbac7" >Commits · last year</text>
     </g>
 <g class="reveal" style="--stat-delay:0.130s">
@@ -195,60 +195,60 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <text x="39" y="266" font-size="14" fill="#adbac7" font-weight="700">Languages</text>
   </g>
     <rect x="28" y="281" width="784" height="8" rx="4" fill="#353445"/>
-    <g clip-path="url(#language-bar)"><g class="language-grow" style="--language-delay:0.08s"><rect x="28" y="281" width="588.2352000000001" height="8" fill="#ffd166"/><rect x="616.2352000000001" y="281" width="88.0432" height="8" fill="#bbe8f2"/><rect x="704.2784" y="281" width="60.446400000000004" height="8" fill="#d7c4f3"/><rect x="764.7248000000001" y="281" width="30.2624" height="8" fill="#ffaec5"/><rect x="794.9872" y="281" width="15.0528" height="8" fill="#ffe9a3"/><rect x="810.0400000000001" y="281" width="1.8816" height="8" fill="#d7c4f3"/><rect x="811.9216000000001" y="281" width="0.0784" height="8" fill="#ffd3b0"/></g></g>
+    <g clip-path="url(#language-bar)"><g class="language-grow" style="--language-delay:0.08s"><rect x="28" y="281" width="596.3888" height="8" fill="#ffd166"/><rect x="624.3888" y="281" width="84.98559999999999" height="8" fill="#bbe8f2"/><rect x="709.3743999999999" y="281" width="57.232" height="8" fill="#d7c4f3"/><rect x="766.6063999999999" y="281" width="29.4" height="8" fill="#ffaec5"/><rect x="796.0063999999999" y="281" width="14.2688" height="8" fill="#ffe9a3"/><rect x="810.2751999999999" y="281" width="1.7247999999999999" height="8" fill="#d7c4f3"/><rect x="811.9999999999999" y="281" width="0.0784" height="8" fill="#ffd3b0"/></g></g>
     <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.12s">
       <circle cx="32" cy="314" r="4" fill="#ffd166"/>
       <text x="44" y="318" font-size="14" fill="#f1eaf7" >JavaScript</text>
-      <text x="404" y="318" font-size="14" fill="#adbac7" text-anchor="end">75.03%</text>
+      <text x="404" y="318" font-size="14" fill="#adbac7" text-anchor="end">76.07%</text>
       </g>
       <rect class="language-track" x="28" y="327" width="376" height="3" rx="1.5" fill="#353445" opacity=".6"/>
-      <rect class="language-grow language-progress" x="28" y="327" width="282.1128" height="3" rx="1.5" fill="#ffd166" style="--language-delay:0.20s"/>
+      <rect class="language-grow language-progress" x="28" y="327" width="286.0232" height="3" rx="1.5" fill="#ffd166" style="--language-delay:0.20s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.19s">
       <circle cx="440" cy="314" r="4" fill="#bbe8f2"/>
       <text x="452" y="318" font-size="14" fill="#f1eaf7" >CSS</text>
-      <text x="812" y="318" font-size="14" fill="#adbac7" text-anchor="end">11.23%</text>
+      <text x="812" y="318" font-size="14" fill="#adbac7" text-anchor="end">10.84%</text>
       </g>
       <rect class="language-track" x="436" y="327" width="376" height="3" rx="1.5" fill="#353445" opacity=".6"/>
-      <rect class="language-grow language-progress" x="436" y="327" width="42.2248" height="3" rx="1.5" fill="#bbe8f2" style="--language-delay:0.27s"/>
+      <rect class="language-grow language-progress" x="436" y="327" width="40.7584" height="3" rx="1.5" fill="#bbe8f2" style="--language-delay:0.27s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.26s">
       <circle cx="32" cy="346" r="4" fill="#d7c4f3"/>
       <text x="44" y="350" font-size="14" fill="#f1eaf7" >C#</text>
-      <text x="404" y="350" font-size="14" fill="#adbac7" text-anchor="end">7.71%</text>
+      <text x="404" y="350" font-size="14" fill="#adbac7" text-anchor="end">7.30%</text>
       </g>
       <rect class="language-track" x="28" y="359" width="376" height="3" rx="1.5" fill="#353445" opacity=".6"/>
-      <rect class="language-grow language-progress" x="28" y="359" width="28.9896" height="3" rx="1.5" fill="#d7c4f3" style="--language-delay:0.34s"/>
+      <rect class="language-grow language-progress" x="28" y="359" width="27.447999999999997" height="3" rx="1.5" fill="#d7c4f3" style="--language-delay:0.34s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.33s">
       <circle cx="440" cy="346" r="4" fill="#ffaec5"/>
       <text x="452" y="350" font-size="14" fill="#f1eaf7" >HTML</text>
-      <text x="812" y="350" font-size="14" fill="#adbac7" text-anchor="end">3.86%</text>
+      <text x="812" y="350" font-size="14" fill="#adbac7" text-anchor="end">3.75%</text>
       </g>
       <rect class="language-track" x="436" y="359" width="376" height="3" rx="1.5" fill="#353445" opacity=".6"/>
-      <rect class="language-grow language-progress" x="436" y="359" width="14.513599999999999" height="3" rx="1.5" fill="#ffaec5" style="--language-delay:0.41s"/>
+      <rect class="language-grow language-progress" x="436" y="359" width="14.1" height="3" rx="1.5" fill="#ffaec5" style="--language-delay:0.41s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.40s">
       <circle cx="32" cy="378" r="4" fill="#ffe9a3"/>
       <text x="44" y="382" font-size="14" fill="#f1eaf7" >Python</text>
-      <text x="404" y="382" font-size="14" fill="#adbac7" text-anchor="end">1.92%</text>
+      <text x="404" y="382" font-size="14" fill="#adbac7" text-anchor="end">1.82%</text>
       </g>
       <rect class="language-track" x="28" y="391" width="376" height="3" rx="1.5" fill="#353445" opacity=".6"/>
-      <rect class="language-grow language-progress" x="28" y="391" width="7.2192" height="3" rx="1.5" fill="#ffe9a3" style="--language-delay:0.48s"/>
+      <rect class="language-grow language-progress" x="28" y="391" width="6.8432" height="3" rx="1.5" fill="#ffe9a3" style="--language-delay:0.48s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.47s">
       <circle cx="440" cy="378" r="4" fill="#d7c4f3"/>
       <text x="452" y="382" font-size="14" fill="#f1eaf7" >PowerShell</text>
-      <text x="812" y="382" font-size="14" fill="#adbac7" text-anchor="end">0.24%</text>
+      <text x="812" y="382" font-size="14" fill="#adbac7" text-anchor="end">0.22%</text>
       </g>
       <rect class="language-track" x="436" y="391" width="376" height="3" rx="1.5" fill="#353445" opacity=".6"/>
-      <rect class="language-grow language-progress" x="436" y="391" width="0.9024" height="3" rx="1.5" fill="#d7c4f3" style="--language-delay:0.55s"/>
+      <rect class="language-grow language-progress" x="436" y="391" width="0.8271999999999999" height="3" rx="1.5" fill="#d7c4f3" style="--language-delay:0.55s"/>
     </g>
 <g class="language-entry">
       <g class="language-pop" style="--language-delay:0.54s">

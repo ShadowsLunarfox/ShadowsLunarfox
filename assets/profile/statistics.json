@@ -1,12 +1,12 @@
 {
   "overview": {
     "stars": 69,
-    "commits": 228,
+    "commits": 231,
     "prs": 2,
     "issues": 1,
     "contribs": 1,
     "rank": "B-",
-    "rankProgress": 0.33295349
+    "rankProgress": 0.33368718
   },
   "streak": {
     "mode": "daily",
@@ -27,33 +27,33 @@
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 75.03,
-      "percentage": "75.03%"
+      "percent": 76.07,
+      "percentage": "76.07%"
     },
     {
       "name": "CSS",
-      "percent": 11.23,
-      "percentage": "11.23%"
+      "percent": 10.84,
+      "percentage": "10.84%"
     },
     {
       "name": "C#",
-      "percent": 7.71,
-      "percentage": "7.71%"
+      "percent": 7.3,
+      "percentage": "7.30%"
     },
     {
       "name": "HTML",
-      "percent": 3.86,
-      "percentage": "3.86%"
+      "percent": 3.75,
+      "percentage": "3.75%"
     },
     {
       "name": "Python",
-      "percent": 1.92,
-      "percentage": "1.92%"
+      "percent": 1.82,
+      "percentage": "1.82%"
     },
     {
       "name": "PowerShell",
-      "percent": 0.24,
-      "percentage": "0.24%"
+      "percent": 0.22,
+      "percentage": "0.22%"
     },
     {
       "name": "Batchfile",
