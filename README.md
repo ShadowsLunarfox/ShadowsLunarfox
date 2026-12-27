@@ -133,8 +133,8 @@
 <!-- BEGIN daily-dev-note -->
 <blockquote>
 <h3 align="center">💬 <samp>Daily Dev Note</samp></h3>
-<h3 align="center"><em>Still looking for the bug. Found three better variable names.</em></h3>
-<p align="center">2026-12-27 · Kuala Lumpur</p>
+<h3 align="center"><em>Debugging status: from &quot;no idea&quot; to &quot;getting somewhere&quot;.</em></h3>
+<p align="center">2026-12-28 · Kuala Lumpur</p>
 </blockquote>
 <!-- END daily-dev-note -->
 
@@ -322,12 +322,12 @@
 <h2 align="center">🎭 <samp>Daily Dev Meme</samp></h2>
 
 <p align="center">
-  <a href="https://redd.it/1ypbtgb">
-    <img src="assets/profile/dev-meme/current.png?v=243296225877" alt="Programming meme: theWall" width="252" />
+  <a href="https://redd.it/1yulzai">
+    <img src="assets/profile/dev-meme/current.png?v=5b9fdfeaffe9" alt="Programming meme: noCrumblesLeft" width="520" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://redd.it/1ypbtgb">r/ProgrammerHumor · u/juglugs</a> · 2026-12-27</sub>
+  <sub><a href="https://redd.it/1yulzai">r/ProgrammerHumor · u/its-MAGNETIC</a> · 2026-12-28</sub>
 </p>
 <!-- END dev-meme -->
 
