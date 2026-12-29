@@ -133,8 +133,8 @@
 <!-- BEGIN daily-dev-note -->
 <blockquote>
 <h3 align="center">💬 <samp>Daily Dev Note</samp></h3>
-<h3 align="center"><em>Write down the idea before opening the editor.</em></h3>
-<p align="center">2026-12-29 · Kuala Lumpur</p>
+<h3 align="center"><em>It finally works. Commit first, celebrate second.</em></h3>
+<p align="center">2026-12-30 · Kuala Lumpur</p>
 </blockquote>
 <!-- END daily-dev-note -->
 
@@ -322,12 +322,12 @@
 <h2 align="center">🎭 <samp>Daily Dev Meme</samp></h2>
 
 <p align="center">
-  <a href="https://redd.it/1yvxln7">
-    <img src="assets/profile/dev-meme/current.png?v=0d76e8510fa3" alt="Programming meme: zeroConflicts" width="326" />
+  <a href="https://redd.it/1yp6shr">
+    <img src="assets/profile/dev-meme/current.png?v=b8f7e7e7e959" alt="Programming meme: whenYouArePaidByTheLineOfCode" width="238" />
   </a>
 </p>
 <p align="center">
-  <sub><a href="https://redd.it/1yvxln7">r/ProgrammerHumor · u/EntrepreneurDev</a> · 2026-12-29</sub>
+  <sub><a href="https://redd.it/1yp6shr">r/ProgrammerHumor · u/kariwarez</a> · 2026-12-30</sub>
 </p>
 <!-- END dev-meme -->
 
