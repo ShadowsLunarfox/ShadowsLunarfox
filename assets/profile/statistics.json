@@ -1,12 +1,12 @@
 {
   "overview": {
     "stars": 69,
-    "commits": 231,
+    "commits": 232,
     "prs": 2,
     "issues": 1,
     "contribs": 1,
     "rank": "B-",
-    "rankProgress": 0.33368718
+    "rankProgress": 0.3327433
   },
   "streak": {
     "mode": "daily",
@@ -27,28 +27,28 @@
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 76.07,
-      "percentage": "76.07%"
+      "percent": 73.93,
+      "percentage": "73.93%"
     },
     {
       "name": "CSS",
-      "percent": 10.84,
-      "percentage": "10.84%"
+      "percent": 10.47,
+      "percentage": "10.47%"
     },
     {
       "name": "C#",
-      "percent": 7.3,
-      "percentage": "7.30%"
+      "percent": 7.03,
+      "percentage": "7.03%"
     },
     {
       "name": "HTML",
-      "percent": 3.75,
-      "percentage": "3.75%"
+      "percent": 6.59,
+      "percentage": "6.59%"
     },
     {
       "name": "Python",
-      "percent": 1.82,
-      "percentage": "1.82%"
+      "percent": 1.75,
+      "percentage": "1.75%"
     },
     {
       "name": "PowerShell",
